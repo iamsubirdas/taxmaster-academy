@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102542">
+<title>TAXMASTER ACADEMY | Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">TAXMASTER <span>ACADEMY</span></div>
+    <div class="badge">PRACTICAL TAX TRAINING</div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="tag">ONLINE TRAINING PROGRAM</div>
+        <h1>Master the Skills of<br><span>Tax & Compliance</span></h1>
+        <p>Learn practical skills in Income Tax, GST, MSME Registration and more.</p>
+    </section>
+
+    <section class="registration">
+        <div class="form-heading">
+            <h2>Join Our Training</h2>
+            <p>Complete your registration below.</p>
+        </div>
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="10-digit mobile number"
+            pattern="[6-9][0-9]{9}" maxlength="10" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>State</label>
+            <select id="state" required>
+                <option value="">Select your state</option>
+                <option>West Bengal</option>
+                <option>Odisha</option>
+                <option>Bihar</option>
+                <option>Jharkhand</option>
+                <option>Assam</option>
+                <option>Delhi</option>
+                <option>Maharashtra</option>
+                <option>Uttar Pradesh</option>
+                <option>Other</option>
+            </select>
+
+            <div class="price-box">
+                <div>
+                    <small>Registration Fee</small>
+                    <h2>₹29 <span>INR</span></h2>
+                </div>
+                <div class="secure">✓ Secure Payment</div>
+            </div>
+
+            <button type="submit" id="payButton">
+                CONTINUE TO PAY ₹29 →
+            </button>
+
+            <p class="disclaimer">
+                By registering, you agree to our training terms and conditions.
+            </p>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="logo">TAXMASTER ACADEMY</div>
+    <p>© 2026 TAXMASTER ACADEMY. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

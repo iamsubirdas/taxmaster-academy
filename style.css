@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #172b45;
+}
+
+header {
+    background: #102542;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #d6ad50;
+}
+
+.badge {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #d6ad50;
+}
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.tag {
+    color: #a47b25;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    line-height: 1.3;
+    color: #102542;
+}
+
+.hero h1 span {
+    color: #b38b36;
+}
+
+.hero p {
+    color: #68778a;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.registration {
+    background: white;
+    max-width: 510px;
+    margin: auto;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 10px 40px rgba(16,37,66,.08);
+}
+
+.form-heading {
+    margin-bottom: 25px;
+}
+
+.form-heading h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.form-heading p {
+    color: #8290a0;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 17px 0 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce3ec;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: #b38b36;
+}
+
+.price-box {
+    margin-top: 25px;
+    padding: 18px;
+    background: #f5f7fa;
+    border-radius: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-box small {
+    color: #68778a;
+}
+
+.price-box h2 {
+    font-size: 30px;
+    margin-top: 5px;
+    color: #102542;
+}
+
+.price-box h2 span {
+    font-size: 11px;
+}
+
+.secure {
+    color: #16834d;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 17px;
+    background: #102542;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b38b36;
+}
+
+.disclaimer {
+    color: #929dab;
+    text-align: center;
+    font-size: 11px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+footer {
+    background: #102542;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    color: #aeb9c8;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+@media(max-width:600px) {
+    header {
+        padding: 18px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .badge {
+        font-size: 8px;
+    }
+
+    main {
+        padding: 40px 15px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .registration {
+        padding: 23px 18px;
+    }
+}

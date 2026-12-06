@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,16 +7,18 @@
 <meta name="theme-color" content="#102542">
 <title>Payment Confirmed | TAXMASTER ACADEMY</title>
 <link rel="stylesheet" href="style.css">
+
 <style>
   .success-card {
     max-width: 480px;
     margin: 40px auto;
     background: #ffffff;
-    padding: 30px 24px;
+    padding: 32px 24px;
     border-radius: 12px;
     box-shadow: 0 8px 24px rgba(0,0,0,0.08);
     text-align: center;
   }
+
   .success-badge {
     display: inline-block;
     background: #dcfce7;
@@ -26,6 +29,7 @@
     font-size: 13px;
     margin-bottom: 14px;
   }
+
   .whatsapp-btn {
     display: block;
     background: #25D366;
@@ -34,23 +38,17 @@
     font-weight: 700;
     padding: 15px 20px;
     border-radius: 8px;
-    margin: 20px 0 14px;
+    margin: 22px 0 14px;
     font-size: 16px;
+    transition: background 0.2s ease;
   }
+
   .whatsapp-btn:hover {
     background: #1ebe5d;
   }
-  .link-box {
-    background: #f1f5f9;
-    border: 1px dashed #94a3b8;
-    padding: 12px;
-    border-radius: 8px;
-    font-size: 13px;
-    word-break: break-all;
-    color: #0f172a;
-  }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -60,20 +58,22 @@
 
 <main>
     <div class="success-card">
+
         <div class="success-badge">✓ PAYMENT SUCCESSFUL (₹29)</div>
+
         <h2 id="welcomeHeading">Welcome to TaxMaster Academy!</h2>
+
         <p style="color:#475569; font-size:15px; line-height:1.6;">
             Your registration is complete. Click the button below to join our Premium WhatsApp Batch Group for class links and updates.
         </p>
 
-        <a href="https://chat.whatsapp.com/Lss55JpAHjULD1FnmKt37c?s=cl&p=a&iam=2" class="whatsapp-btn" target="_blank" rel="noopener">
+        <a href="https://chat.whatsapp.com/Lss55JpAHjULD1FnmKt37c?s=cl&p=a&iam=2"
+           class="whatsapp-btn"
+           target="_blank"
+           rel="noopener">
             JOIN WHATSAPP GROUP NOW →
         </a>
 
-        <div class="link-box">
-            <strong>WhatsApp Group URL:</strong><br>
-            <span id="groupUrlText">https://chat.whatsapp.com/Lss55JpAHjULD1FnmKt37c?s=cl&p=a&iam=2</span>
-        </div>
     </div>
 </main>
 
@@ -84,9 +84,12 @@
 
 <script>
   const savedName = localStorage.getItem("tma_student_name");
+
   if (savedName) {
-    document.getElementById("welcomeHeading").textContent = "Welcome, " + savedName + "!";
+    document.getElementById("welcomeHeading").textContent =
+      "Welcome, " + savedName + "!";
   }
 </script>
+
 </body>
 </html>
